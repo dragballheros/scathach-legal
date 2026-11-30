@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scathach Privacy Policy</title>
+  <style>
+    body {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 18px 48px;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.65;
+      color: #111827;
+      background: #f8fafc;
+    }
+    h1, h2 { color: #0f172a; }
+    h2 { margin-top: 28px; }
+    .meta { color: #475569; margin-bottom: 24px; }
+    .box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 22px;
+    }
+    a { color: #0369a1; }
+    ul { padding-left: 1.3em; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> March 6, 2026<br><strong>Last updated:</strong> November 29, 2026</p>
+  <div class="box">
+    <p>This Privacy Policy applies to the Discord bot <strong>Scathach</strong> ("the Bot"), operated by the Bot operator. It describes what information the Bot handles, where that information goes, and how long it is kept. This instance of the Bot is separate from any other bot that may use the Scathach name.</p>
+
+    <h2>1. Information the Bot handles</h2>
+    <p>The Bot does not run ads, does not sell personal information, and does not build a marketing profile of you. It does process and, in some cases, store information needed to run its features:</p>
+    <ul>
+      <li><strong>Discord identifiers and metadata</strong> needed to respond, including server (guild) ID, channel ID, user ID, message ID, and related Discord metadata.</li>
+      <li><strong>Message content</strong> that you send to the Bot, including AI chat and roleplay messages, command text, and image-search tags.</li>
+      <li><strong>Voice audio</strong>, when you use voice-channel AI talk. Short recordings of your speech are transcribed so the Bot can reply, and the Bot's reply may be turned into spoken audio.</li>
+      <li><strong>Server settings</strong> that moderators configure, such as prefix, enabled or disabled commands, welcome settings, NSFW auto-post settings, and blocked tags.</li>
+      <li><strong>Optional feature data</strong>, such as economy/profile stats if those commands are used, music session state, and AI session settings (whether AI talk is on, which channel, which persona, and which user the voice loop is listening to).</li>
+      <li><strong>Technical logs</strong>, such as errors, for debugging and reliability.</li>
+    </ul>
+    <p>If you type personal information into a message to the Bot (a real name, email, address, phone number, or similar), that text may be stored in AI history and sent to the AI providers listed below. Please do not send that kind of information to the Bot.</p>
+
+    <h2>2. What is stored, and for how long</h2>
+    <p>Bot data is stored as a local state file on the Bot operator's computer, not in a separate public database.</p>
+    <ul>
+      <li><strong>AI conversation history.</strong> For each user in each server, the Bot keeps roughly the last 36 AI chat messages so replies can stay in context. That history is removed after about 4 hours of inactivity. It is also cleared for that user when AI talk is turned off with <code>/ai talk</code>, or when that user tells the Bot <code>stop</code>.</li>
+      <li><strong>Server settings, AI session settings, music state, and optional economy/profile data</strong> are kept while the Bot remains in the server and the feature is in use, and may be deleted if the Bot is removed or the operator deletes the state.</li>
+      <li><strong>Temporary audio files</strong> used to transcribe speech or play a voice reply are working files, not a lasting voice archive.</li>
+      <li><strong>Error logs</strong> may be kept for a limited time for debugging and then discarded.</li>
+    </ul>
+
+    <h2>3. Third parties the Bot sends information to</h2>
+    <p>To provide AI chat, voice, images, and hosting, the Bot sends some information to outside services. Those services process it under their own privacy policies, and the Bot operator does not control how long they keep it.</p>
+    <ul>
+      <li><strong>Groq.</strong> AI chat messages and recent AI history are sent to generate replies. Reply text may be sent for text-to-speech. Voice audio may be sent to Groq's Whisper speech-to-text when you use voice-channel AI talk.</li>
+      <li><strong>Google.</strong> Used as a fallback for speech-to-text and for text-to-speech.</li>
+      <li><strong>StreamElements.</strong> Used as a further text-to-speech fallback.</li>
+      <li><strong>Cloudflare R2.</strong> May store copies of imageboard media so the Bot can deliver images. It is not used as a database of user profiles.</li>
+      <li><strong>Image boards</strong> (including Danbooru, Gelbooru, and Rule34). Search tags and related request data are sent to fetch media.</li>
+      <li><strong>Discord.</strong> The Bot receives and sends messages, attachments, and voice through Discord's normal bot service.</li>
+    </ul>
+    <p>The Bot does not sell your personal information. It does not share it with third parties except the service providers above, as needed to run the Bot, or when required by law.</p>
+
+    <h2>4. How the information is used</h2>
+    <ul>
+      <li>To run commands and respond to you, including AI chat and voice.</li>
+      <li>To remember recent conversation context and server settings.</li>
+      <li>To fetch and deliver media you or the server requested.</li>
+      <li>To maintain, debug, and secure the Bot, and to enforce its Terms of Service and Discord's rules.</li>
+    </ul>
+
+    <h2>5. Your choices and deletion</h2>
+    <ul>
+      <li>Stop using the Bot at any time.</li>
+      <li>Clear your AI conversation history by turning AI talk off with <code>/ai talk</code>, or by saying <code>stop</code> to the Bot.</li>
+      <li>Ask the Bot operator to delete other data associated with your Discord user ID where it is reasonably possible. Contact the operator through Discord.</li>
+      <li>Server admins can remove the Bot from a server. That does not automatically erase copies already sent to the third-party services listed above.</li>
+    </ul>
+
+    <h2>6. Age</h2>
+    <p>The Bot is not directed to children and is not intended for anyone under Discord's minimum age. Adult and NSFW features, including adult AI roleplay, are only for users who are at least 18 years old and who meet the age of majority where they live. The Bot does not knowingly collect personal information from children. If you believe it has, contact the operator so the data can be deleted.</p>
+
+    <h2>7. Security</h2>
+    <p>Reasonable measures are used to protect stored data, including keeping the Bot's credentials and state file on the operator's system. No method of transmission or storage is completely secure. Message content and voice that you send to AI features are transmitted to the third-party providers listed in section 3.</p>
+
+    <h2>8. Changes</h2>
+    <p>This Policy may be updated from time to time. The "Last updated" date at the top will change when it does. Continued use of the Bot after an update means you accept the updated Policy. Material changes should also be noted where the Bot is made available.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy questions or deletion requests, contact the Bot operator through Discord.</p>
+    <p><a href="./terms.html">Terms of Service</a> · <a href="./index.html">Legal</a></p>
+  </div>
+</body>
+</html>
